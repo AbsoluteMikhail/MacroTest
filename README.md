@@ -1,6 +1,6 @@
 # Примеры UE 5.4, C++
 Эксперименты с макросами UFUNCTION и UPROPERTY ну и прочее полезное =)
-<br/>Автор проекта [Абсолютный Михаил](https://mikhaile.itch.io)
+<br/>Автор проекта [Абсолютный Михаил](https://absolutemikhail.github.io)
 ## 🌐 Мои соцсеточки:
 <p align="left"> 
   <!--
